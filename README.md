@@ -13,23 +13,28 @@ pip install rendercv
 ```
 
 ## Estructura del Proyecto
-- `Antonio_Cruz_Nagy_CV.yaml`: El archivo fuente que contiene toda tu información profesional (educación, experiencia, habilidades, etc.).
-- `rendercv_output/`: Carpeta que se genera automáticamente y que contiene las diferentes versiones de tu CV (PDF, HTML, PNG, Markdown).
+- `Antonio_Cruz_Nagy_CV_ES.yaml`: El archivo fuente en español con toda tu información profesional (educación, experiencia, habilidades, etc.).
+- `Antonio_Cruz_Nagy_CV_EN.yaml`: El archivo fuente en inglés, con el mismo contenido traducido.
+- `rendercv_output/es/`: Carpeta que se genera automáticamente y que contiene las diferentes versiones del CV en español (PDF, HTML, PNG, Markdown).
+- `rendercv_output/en/`: Carpeta que se genera automáticamente y que contiene las diferentes versiones del CV en inglés (PDF, HTML, PNG, Markdown).
+
+> El TFG no se publica de forma intencionada: su protección mediante patente está en curso.
 
 ## Comandos Principales
 
 ### 1. Generar el CV
-Para procesar el archivo YAML y generar los documentos resultantes, utiliza el comando:
+Para procesar los archivos YAML y generar los documentos resultantes, utiliza los comandos:
 
 ```bash
-rendercv render Antonio_Cruz_Nagy_CV.yaml
+rendercv render Antonio_Cruz_Nagy_CV_ES.yaml
+rendercv render Antonio_Cruz_Nagy_CV_EN.yaml
 ```
 
 ### 2. Renderizado con previsualización en vivo (Modo Watch)
-Si estás editando el archivo YAML y quieres que el CV se regenere automáticamente cada vez que guardes los cambios, ejecuta:
+Si estás editando un archivo YAML y quieres que el CV se regenere automáticamente cada vez que guardes los cambios, ejecuta:
 
 ```bash
-rendercv render Antonio_Cruz_Nagy_CV.yaml --watch
+rendercv render Antonio_Cruz_Nagy_CV_ES.yaml --watch
 ```
 
 ### 3. Crear una nueva plantilla

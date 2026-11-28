@@ -1,0 +1,105 @@
+cv:
+  name: Antonio Cruz Nagy
+  headline: Full-Stack Software Engineer · TypeScript, Cloud & Data
+  location: Ferrol, A Coruña (Spain) · Remote
+  email: devinfojob@gmail.com
+  phone: +34-640624201
+  social_networks:
+    - network: LinkedIn
+      username: antonio-cruz-nagy
+    - network: GitHub
+      username: tonyCruzNagy
+  sections:
+    profile:
+      - "Software engineer with over four years building and operating production software, from architecture design through deployment and operations. Co-founder and CTO of a salary-benchmarking SaaS platform built on TypeScript, PostgreSQL and GCP, where I led the product rewrite, the data pipeline and multi-tenant security. I complement that work with software for industrial environments: real-time computer vision, robotics orchestration and geometric optimization."
+    experience:
+      - company: Prosfy
+        position: Co-Founder & CTO
+        start_date: 2022-06
+        end_date: present
+        location: Remote (Spain)
+        summary: Salary-benchmarking SaaS. Salary bands, compensation data and labour-market analysis built from job postings.
+        highlights:
+          - "Led the product rewrite in TypeScript on a monorepo with Nuxt 4, Hono, oRPC and Drizzle/PostgreSQL: 212 end-to-end typed procedures, 117 migrations and over 1,200 test files with Vitest and Playwright."
+          - "Designed the domain-modular architecture and the shared typed contract between API and frontend, removing model duplication and client-server mismatches."
+          - "Built the BigQuery data pipeline with Dataform (727 medallion-architecture models) and LLM enrichment using Gemini 2.5 and BigQuery ML over 1.3 million job postings."
+          - "Implemented the multi-tenant model with per-organization roles and permissions and hardened tenant isolation following an internal security audit."
+          - "Shipped an MCP server with its own OAuth and Stripe billing, and migrated CV extraction to Vertex AI in an EU region to meet GDPR and data-protection impact requirements."
+          - "Operate the product on GCP (Cloud Run, Cloud Build, Cloud SQL) and Cloudflare, with Sentry observability."
+      - company: Navantia
+        position: Software Engineer
+        start_date: 2026-03
+        end_date: present
+        location: Ferrol, A Coruña
+        summary: Plant software for naval block manufacturing. Computer vision, robotics and geometric optimization tooling.
+        highlights:
+          - "Built the operator HMI for 34 waste containers with real-time computer vision: FastAPI, MQTT and SSE, with ONNX Runtime and OpenCV inference over RTSP cameras, deployed in containers on the factory floor."
+          - "Built the orchestration service for a humanoid robot: UWB indoor positioning (Sewio), priority-with-aging scheduling and battery policy, on a hexagonal architecture with simulation and hardware adapters, deployed on Kubernetes."
+          - "Took a workshop palletizing tool to production from my thesis: a nesting engine with NFP geometry that reduces the number of containers, with a FastAPI/htmx interface and 46 test files."
+          - "Built a WebAR catalogue (MindAR and three.js) for industrial heritage, with QR access, three languages and Cloudflare delivery, replacing a commercial licence."
+    projects:
+      - name: "Thesis: 2.5D/3D palletizing optimization (bin packing)"
+        start_date: 2026-04
+        end_date: 2026-09
+        summary: Formulated plate palletizing as a 2.5D/3D bin-packing problem and built a custom engine with NFP geometry, combining LNS, tabu search and VNS on reproducible benchmarks.
+        highlights:
+          - "Result: 1,461 parts in 31 containers versus 32 in the initial distribution, with 3D geometric validation and a workshop interface."
+          - "Patent protection in progress. The code is not public."
+    education:
+      - institution: Universidade da Coruña
+        degree: BSc
+        area: Industrial Electronics & Automation Engineering
+        start_date: 2021-09
+        end_date: 2026-09
+        highlights:
+          - Specialization in IoT and Big Data
+    publications:
+      - title: "[NFC technology implementation in the HORECA channel: sustainability, loyalty and user profiling](https://www.academia.edu/85796185/Implementaci%C3%B3n_de_tecnolog%C3%ADa_NFC_en_el_canal_HORECA_sostenibilidad_fidelizaci%C3%B3n_y_definici%C3%B3n_del_perfil_del_usuario)"
+        authors:
+          - "*Antonio Cruz Nagy*"
+          - Felix Puime-Guillen
+          - Sofia Yaringaño Rivera
+        doi: 10.22490/25392786.6106
+        journal: Revista Estrategia Organizacional
+        date: 2022-11
+    skills:
+      - label: Languages
+        details: TypeScript, Python, SQL, Dart, JavaScript, C++
+      - label: Frontend
+        details: Vue 3, Nuxt 4, Astro, Tailwind CSS, htmx, Flutter
+      - label: Backend & APIs
+        details: Node.js, Bun, Hono, oRPC, FastAPI, REST & OpenAPI, OAuth2, RBAC
+      - label: Data
+        details: PostgreSQL, Drizzle ORM, BigQuery, Dataform, SQLite, Firestore, Typesense
+      - label: Cloud & infrastructure
+        details: GCP (Cloud Run, Cloud Build, Cloud SQL, Vertex AI), Cloudflare, Docker, Podman, Kubernetes, GitHub Actions, CI/CD
+      - label: Testing
+        details: Vitest, Playwright, pytest, bun test
+      - label: Methodology
+        details: Agile (Kanban)
+      - label: AI, vision & 3D
+        details: Vertex AI, Gemini, PyTorch, scikit-learn, ONNX Runtime, OpenCV, three.js, MindAR
+      - label: Languages spoken
+        details: Spanish (native), English (B2)
+design:
+  theme: engineeringclassic
+  page:
+    show_footer: true
+  typography:
+    line_spacing: 0.7em
+    alignment: left
+    font_size:
+      connections: 9pt
+  header:
+    connections:
+      phone_number_format: E164
+locale:
+  language: english
+settings:
+  current_date: "2026-11-28"
+  render_command:
+    pdf_path: rendercv_output/en/Antonio_Cruz_Nagy_CV_EN.pdf
+    markdown_path: rendercv_output/en/Antonio_Cruz_Nagy_CV_EN.md
+    html_path: rendercv_output/en/Antonio_Cruz_Nagy_CV_EN.html
+    png_path: rendercv_output/en/Antonio_Cruz_Nagy_CV_EN.png
+    typst_path: rendercv_output/en/Antonio_Cruz_Nagy_CV_EN.typ
