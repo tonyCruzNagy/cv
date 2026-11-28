@@ -1,0 +1,41 @@
+name: Release CV
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install RenderCV
+        run: pip install "rendercv[full]==2.8.*"
+
+      - name: Render both CVs
+        run: |
+          set -euo pipefail
+          rendercv render Antonio_Cruz_Nagy_CV_ES.yaml
+          rendercv render Antonio_Cruz_Nagy_CV_EN.yaml
+
+      - name: Create GitHub release with both PDFs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create "${GITHUB_REF_NAME}" \
+            rendercv_output/es/Antonio_Cruz_Nagy_CV_ES.pdf \
+            rendercv_output/en/Antonio_Cruz_Nagy_CV_EN.pdf \
+            --title "CV ${GITHUB_REF_NAME}" \
+            --generate-notes
