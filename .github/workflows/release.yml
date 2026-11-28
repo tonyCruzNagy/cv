@@ -4,6 +4,12 @@ on:
   push:
     tags:
       - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Existing tag to publish"
+        required: true
+        type: string
 
 permissions:
   contents: write
@@ -11,9 +17,13 @@ permissions:
 jobs:
   release:
     runs-on: ubuntu-latest
+    env:
+      TAG: ${{ inputs.tag || github.ref_name }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag || github.ref_name }}
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
@@ -34,8 +44,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          gh release create "${GITHUB_REF_NAME}" \
+          gh release create "$TAG" \
             rendercv_output/es/Antonio_Cruz_Nagy_CV_ES.pdf \
             rendercv_output/en/Antonio_Cruz_Nagy_CV_EN.pdf \
-            --title "CV ${GITHUB_REF_NAME}" \
+            --title "CV $TAG" \
             --generate-notes
