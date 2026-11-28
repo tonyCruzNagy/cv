@@ -27,6 +27,8 @@ SaaS de benchmarking salarial. Bandas salariales, datos de compensación y anál
 
 - Publiqué un servidor MCP con OAuth propio y facturación con Stripe, y migré la extracción de CV a Vertex AI en región europea para cumplir el RGPD y la evaluación de impacto.
 
+- Diseñé un bucle agéntico de mantenimiento sobre el servidor MCP: cada día un agente recoge las incidencias de Sentry, abre una PR con el arreglo propuesto, la somete a cuatro revisiones automáticas (riesgo, resiliencia, legibilidad y fiabilidad) y el CI etiqueta la PR con el veredicto que decide su publicación.
+
 - Opero el producto en GCP (Cloud Run, Cloud Build, Cloud SQL) y Cloudflare, con observabilidad en Sentry.
 
 
@@ -39,7 +41,7 @@ Software de planta para la fabricación de bloques navales. Visión artificial, 
 
 - Desarrollé la HMI de operario de 34 contenedores de residuos con visión artificial en tiempo real: FastAPI, MQTT y SSE, con inferencia ONNX Runtime y OpenCV sobre cámaras RTSP, desplegada en contenedores en la propia planta.
 
-- Construí el servicio de orquestación de un robot humanoide: posicionamiento interior por UWB (Sewio), planificación con prioridades y envejecimiento y política de batería, sobre arquitectura hexagonal con adaptadores de simulación y hardware, desplegado en Kubernetes.
+- Construí el servicio de orquestación de un robot humanoide: posicionamiento interior por UWB (Sewio), planificación con prioridades y envejecimiento y política de batería, sobre arquitectura hexagonal con adaptadores de simulación y hardware.
 
 - Llevé a producción una herramienta de paletizado de taller a partir de mi TFG: motor de nesting con geometría NFP que reduce el número de contenedores, con interfaz FastAPI/htmx y 46 ficheros de test.
 
@@ -88,11 +90,13 @@ Nov 2022
 
 **Datos:** PostgreSQL, Drizzle ORM, BigQuery, Dataform, SQLite, Firestore, Typesense
 
-**Cloud e infraestructura:** GCP (Cloud Run, Cloud Build, Cloud SQL, Vertex AI), Cloudflare, Docker, Podman, Kubernetes, GitHub Actions, CI/CD
+**Cloud e infraestructura:** GCP (Cloud Run, Cloud Build, Cloud SQL, Vertex AI), Cloudflare, Docker, Podman, GitHub Actions, CI/CD
 
 **Testing:** Vitest, Playwright, pytest, bun test
 
 **Metodología:** Agile (Kanban)
+
+**Agentes:** MCP, bucles agénticos, tool calling
 
 **IA, visión y 3D:** Vertex AI, Gemini, PyTorch, scikit-learn, ONNX Runtime, OpenCV, three.js, MindAR
 

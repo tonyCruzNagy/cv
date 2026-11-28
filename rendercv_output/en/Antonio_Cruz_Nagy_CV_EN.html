@@ -70,6 +70,9 @@
         <p>Shipped an MCP server with its own OAuth and Stripe billing, and migrated CV extraction to Vertex AI in an EU region to meet GDPR and data-protection impact requirements.</p>
         </li>
         <li>
+        <p>Designed an agentic maintenance loop on top of the MCP server: every day an agent collects Sentry issues, opens a pull request with a proposed fix, runs four automated reviews over it (risk, resilience, readability, reliability) and CI labels the PR with the verdict that gates publication.</p>
+        </li>
+        <li>
         <p>Operate the product on GCP (Cloud Run, Cloud Build, Cloud SQL) and Cloudflare, with Sentry observability.</p>
         </li>
         </ul>
@@ -81,7 +84,7 @@
         <p>Built the operator HMI for 34 waste containers with real-time computer vision: FastAPI, MQTT and SSE, with ONNX Runtime and OpenCV inference over RTSP cameras, deployed in containers on the factory floor.</p>
         </li>
         <li>
-        <p>Built the orchestration service for a humanoid robot: UWB indoor positioning (Sewio), priority-with-aging scheduling and battery policy, on a hexagonal architecture with simulation and hardware adapters, deployed on Kubernetes.</p>
+        <p>Built the orchestration service for a humanoid robot: UWB indoor positioning (Sewio), priority-with-aging scheduling and battery policy, on a hexagonal architecture with simulation and hardware adapters.</p>
         </li>
         <li>
         <p>Took a workshop palletizing tool to production from my thesis: a nesting engine with NFP geometry that reduces the number of containers, with a FastAPI/htmx interface and 46 test files.</p>
@@ -118,9 +121,10 @@
         <p><strong>Frontend:</strong> Vue 3, Nuxt 4, Astro, Tailwind CSS, htmx, Flutter</p>
         <p><strong>Backend &amp; APIs:</strong> Node.js, Bun, Hono, oRPC, FastAPI, REST &amp; OpenAPI, OAuth2, RBAC</p>
         <p><strong>Data:</strong> PostgreSQL, Drizzle ORM, BigQuery, Dataform, SQLite, Firestore, Typesense</p>
-        <p><strong>Cloud &amp; infrastructure:</strong> GCP (Cloud Run, Cloud Build, Cloud SQL, Vertex AI), Cloudflare, Docker, Podman, Kubernetes, GitHub Actions, CI/CD</p>
+        <p><strong>Cloud &amp; infrastructure:</strong> GCP (Cloud Run, Cloud Build, Cloud SQL, Vertex AI), Cloudflare, Docker, Podman, GitHub Actions, CI/CD</p>
         <p><strong>Testing:</strong> Vitest, Playwright, pytest, bun test</p>
         <p><strong>Methodology:</strong> Agile (Kanban)</p>
+        <p><strong>Agents:</strong> MCP, agent loops, tool calling</p>
         <p><strong>AI, vision &amp; 3D:</strong> Vertex AI, Gemini, PyTorch, scikit-learn, ONNX Runtime, OpenCV, three.js, MindAR</p>
         <p><strong>Languages spoken:</strong> Spanish (native), English (B2)</p>
     </article>

@@ -24,7 +24,7 @@
   colors-links: rgb(0, 79, 144),
   colors-footer: rgb(128, 128, 128),
   colors-top-note: rgb(128, 128, 128),
-  typography-line-spacing: 0.7em,
+  typography-line-spacing: 0.6em,
   typography-alignment: "left",
   typography-date-and-location-column-alignment: right,
   typography-font-family-body: "Raleway",
@@ -127,6 +127,8 @@ Software engineer with over four years building and operating production softwar
 
     - Shipped an MCP server with its own OAuth and Stripe billing, and migrated CV extraction to Vertex AI in an EU region to meet GDPR and data-protection impact requirements.
 
+    - Designed an agentic maintenance loop on top of the MCP server: every day an agent collects Sentry issues, opens a pull request with a proposed fix, runs four automated reviews over it (risk, resilience, readability, reliability) and CI labels the PR with the verdict that gates publication.
+
     - Operate the product on GCP (Cloud Run, Cloud Build, Cloud SQL) and Cloudflare, with Sentry observability.
 
   ],
@@ -146,7 +148,7 @@ Software engineer with over four years building and operating production softwar
 
     - Built the operator HMI for 34 waste containers with real-time computer vision: FastAPI, MQTT and SSE, with ONNX Runtime and OpenCV inference over RTSP cameras, deployed in containers on the factory floor.
 
-    - Built the orchestration service for a humanoid robot: UWB indoor positioning (Sewio), priority-with-aging scheduling and battery policy, on a hexagonal architecture with simulation and hardware adapters, deployed on Kubernetes.
+    - Built the orchestration service for a humanoid robot: UWB indoor positioning (Sewio), priority-with-aging scheduling and battery policy, on a hexagonal architecture with simulation and hardware adapters.
 
     - Took a workshop palletizing tool to production from my thesis: a nesting engine with NFP geometry that reduces the number of containers, with a FastAPI\/htmx interface and 46 test files.
 
@@ -222,11 +224,13 @@ Software engineer with over four years building and operating production softwar
 
 #strong[Data:] PostgreSQL, Drizzle ORM, BigQuery, Dataform, SQLite, Firestore, Typesense
 
-#strong[Cloud & infrastructure:] GCP (Cloud Run, Cloud Build, Cloud SQL, Vertex AI), Cloudflare, Docker, Podman, Kubernetes, GitHub Actions, CI\/CD
+#strong[Cloud & infrastructure:] GCP (Cloud Run, Cloud Build, Cloud SQL, Vertex AI), Cloudflare, Docker, Podman, GitHub Actions, CI\/CD
 
 #strong[Testing:] Vitest, Playwright, pytest, bun test
 
 #strong[Methodology:] Agile (Kanban)
+
+#strong[Agents:] MCP, agent loops, tool calling
 
 #strong[AI, vision & 3D:] Vertex AI, Gemini, PyTorch, scikit-learn, ONNX Runtime, OpenCV, three.js, MindAR
 

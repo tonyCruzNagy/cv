@@ -27,6 +27,8 @@ Salary-benchmarking SaaS. Salary bands, compensation data and labour-market anal
 
 - Shipped an MCP server with its own OAuth and Stripe billing, and migrated CV extraction to Vertex AI in an EU region to meet GDPR and data-protection impact requirements.
 
+- Designed an agentic maintenance loop on top of the MCP server: every day an agent collects Sentry issues, opens a pull request with a proposed fix, runs four automated reviews over it (risk, resilience, readability, reliability) and CI labels the PR with the verdict that gates publication.
+
 - Operate the product on GCP (Cloud Run, Cloud Build, Cloud SQL) and Cloudflare, with Sentry observability.
 
 
@@ -39,7 +41,7 @@ Plant software for naval block manufacturing. Computer vision, robotics and geom
 
 - Built the operator HMI for 34 waste containers with real-time computer vision: FastAPI, MQTT and SSE, with ONNX Runtime and OpenCV inference over RTSP cameras, deployed in containers on the factory floor.
 
-- Built the orchestration service for a humanoid robot: UWB indoor positioning (Sewio), priority-with-aging scheduling and battery policy, on a hexagonal architecture with simulation and hardware adapters, deployed on Kubernetes.
+- Built the orchestration service for a humanoid robot: UWB indoor positioning (Sewio), priority-with-aging scheduling and battery policy, on a hexagonal architecture with simulation and hardware adapters.
 
 - Took a workshop palletizing tool to production from my thesis: a nesting engine with NFP geometry that reduces the number of containers, with a FastAPI/htmx interface and 46 test files.
 
@@ -88,11 +90,13 @@ Nov 2022
 
 **Data:** PostgreSQL, Drizzle ORM, BigQuery, Dataform, SQLite, Firestore, Typesense
 
-**Cloud & infrastructure:** GCP (Cloud Run, Cloud Build, Cloud SQL, Vertex AI), Cloudflare, Docker, Podman, Kubernetes, GitHub Actions, CI/CD
+**Cloud & infrastructure:** GCP (Cloud Run, Cloud Build, Cloud SQL, Vertex AI), Cloudflare, Docker, Podman, GitHub Actions, CI/CD
 
 **Testing:** Vitest, Playwright, pytest, bun test
 
 **Methodology:** Agile (Kanban)
+
+**Agents:** MCP, agent loops, tool calling
 
 **AI, vision & 3D:** Vertex AI, Gemini, PyTorch, scikit-learn, ONNX Runtime, OpenCV, three.js, MindAR
 
