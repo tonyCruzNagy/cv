@@ -39,13 +39,20 @@ jobs:
           rendercv render Antonio_Cruz_Nagy_CV_ES.yaml
           rendercv render Antonio_Cruz_Nagy_CV_EN.yaml
 
-      - name: Create GitHub release with both PDFs
+      - name: Create or update the GitHub release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          gh release create "$TAG" \
-            rendercv_output/es/Antonio_Cruz_Nagy_CV_ES.pdf \
-            rendercv_output/en/Antonio_Cruz_Nagy_CV_EN.pdf \
-            --title "CV $TAG" \
-            --generate-notes
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" \
+              rendercv_output/es/Antonio_Cruz_Nagy_CV_ES.pdf \
+              rendercv_output/en/Antonio_Cruz_Nagy_CV_EN.pdf \
+              --clobber
+          else
+            gh release create "$TAG" \
+              rendercv_output/es/Antonio_Cruz_Nagy_CV_ES.pdf \
+              rendercv_output/en/Antonio_Cruz_Nagy_CV_EN.pdf \
+              --title "CV $TAG" \
+              --generate-notes
+          fi
